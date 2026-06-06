@@ -1,0 +1,129 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#111827;
+    color:white;
+    margin:0;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    background:#1f2937;
+}
+
+.encabezado-universidad,
+.container{
+
+    width:90%;
+    max-width:1100px;
+
+    margin:20px auto;
+
+    background:#1f2937;
+
+    padding:25px;
+
+    border-radius:12px;
+}
+
+button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    margin:5px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.kpis{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-top:25px;
+}
+
+.card{
+
+    flex:1;
+
+    min-width:200px;
+
+    background:#111827;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    text-align:center;
+}
+
+.card p{
+
+    font-size:28px;
+
+    font-weight:bold;
+}
+
+#chartContainer{
+
+    margin-top:30px;
+
+    height:500px;
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+}
+
+th{
+
+    background:#2563eb;
+
+    padding:12px;
+}
+
+td{
+
+    border:1px solid #374151;
+
+    padding:10px;
+
+    text-align:center;
+}
+
+tr:nth-child(even){
+
+    background:#374151;
+}
+
+pre{
+
+    background:#374151;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    white-space:pre-wrap;
+}

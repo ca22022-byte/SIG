@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Inteligente Pokémon</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>DASHBOARD INTELIGENTE POKÉMON</h1>
+    <p>Sistemas de Información </p>
+</header>
+
+<div class="encabezado-universidad">
+
+    <h2>Universidad Cristiana de las Asambleas de Dios</h2>
+
+    <p><strong>Alumna:</strong> Nathaly Alexandra Contreras Arevalo</p>
+
+    <p><strong>Materia:</strong> Sistemas de Información Gerencial</p>
+
+    <p><strong>Catedrático:</strong> Andrés Alfaro</p>
+
+</div>
+
+<div class="container">
+
+    <button onclick="loadPokemon()">
+        Analizar Pokémon
+    </button>
+
+    <div class="kpis">
+
+        <div class="card">
+            <h3>Total Pokémon</h3>
+            <p id="totalPokemon">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Peso Promedio</h3>
+            <p id="avgWeight">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Mayor Peso</h3>
+            <p id="maxWeight">0</p>
+        </div>
+
+    </div>
+
+    <div id="chartContainer">
+        <canvas id="pokemonChart"></canvas>
+    </div>
+
+    <h2>Tabla de Datos</h2>
+
+    <table id="pokemonTable">
+
+        <thead>
+            <tr>
+                <th>Pokémon</th>
+                <th>Altura</th>
+                <th>Peso</th>
+            </tr>
+        </thead>
+
+        <tbody></tbody>
+
+    </table>
+
+    <br>
+
+    <button onclick="exportExcel()">
+        Exportar Excel
+    </button>
+
+    <button onclick="generatePDF()">
+        Generar PDF
+    </button>
+
+    <div id="analysisBox">
+
+        <h2>Análisis Inteligente</h2>
+
+        <pre id="analysis"></pre>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
